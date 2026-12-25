@@ -36,7 +36,7 @@ test("the docs home uses a dark developer-focused palette", () => {
 
 test("purple accents match the favicon and catalog supports future entries", () => {
   assert.match(styles, /--accent:\s*oklch\(0\.79 0\.16 295\)/);
-  assert.match(favicon, /#c4b5fd/i);
-  assert.match(favicon, /<text[^>]*>A\.<\/text>/);
+  assert.match(favicon, /#a78bfa/i);
+  assert.match(page, /<img[^>]+src="\/favicon\.svg"[^>]+alt=""/);
   assert.match(page, /localSkills\.map/);
 });

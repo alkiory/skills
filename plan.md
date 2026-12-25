@@ -81,3 +81,9 @@ Swapped accent/focus/status hues to violet, updated the favicon mark and dark ba
 > last change, change "A" fot he favicon if does not exist generate the same icon for this navbar, then commit with [https://www.conventionalcommits.org/en/v1.0.0/](https://www.conventionalcommits.org/en/v1.0.0/) and finaly push
 
 Replaced the geometric favicon mark with the navbar's violet rounded-square `A.` mark. The whole uncommitted site is the single initial feature commit; remote push remains pending explicit destination and credential/session authorization.
+
+### L6 — Use the supplied mark in the navbar
+
+> bro, I mean to change the "A" for the image I attached
+
+Reused `/favicon.svg` for the navbar brand image so the supplied geometric mark replaces the text `A.` and stays consistent with the browser icon.
