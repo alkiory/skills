@@ -7,20 +7,35 @@ const localSkills = skills.filter((skill) => skill.surface === "local");
 const usageExamples = publicSkill?.usageExamples ?? [];
 
 const title = "Alkiory Skills — Custom Design Lab and engineering workflows";
-const description = "Set up Alkiory's public Custom Design Lab Agent Skill, see real prompts, and browse the engineering skills available locally.";
+const description =
+  "Set up Alkiory's public Custom Design Lab Agent Skill, see real prompts, and browse the engineering skills available locally.";
 ---
 
 <SiteLayout title={title} description={description}>
   <header class="topbar">
     <a class="brand" href="#start" aria-label="Alkiory Skills home">
       <img class="brand-symbol" src="/favicon.svg" alt="" aria-hidden="true" />
-      <span>Alkiory <span class="brand-secondary">/ Skills</span></span>
+      <span>
+        Alkiory <span class="brand-secondary">/ Skills</span>
+      </span>
     </a>
     <div class="topbar-actions">
       <span class="topbar-note">Docs for developers &amp; agents</span>
-      {publicSkill?.repositoryUrl && <a class="repo-link" href={publicSkill.repositoryUrl} target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>}
+      {publicSkill?.repositoryUrl && (
+        <a
+          class="repo-link"
+          href={publicSkill.repositoryUrl}
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      )}
       <details class="mobile-nav">
-        <summary aria-label="Open documentation navigation"><span></span><span></span></summary>
+        <summary aria-label="Open documentation navigation">
+          <span></span>
+          <span></span>
+        </summary>
         <nav aria-label="Mobile documentation navigation">
           <a href="#start">Start here</a>
           <a href="#quick-setup">Quick setup</a>
@@ -35,88 +50,263 @@ const description = "Set up Alkiory's public Custom Design Lab Agent Skill, see 
     <aside class="sidebar" aria-label="Documentation navigation">
       <p class="sidebar-heading">GET STARTED</p>
       <nav class="sidebar-nav" aria-label="Get started">
-        <a class="sidebar-link is-active" href="#start" aria-current="page">Overview</a>
-        <a class="sidebar-link" href="#quick-setup">Quick setup</a>
-        <a class="sidebar-link" href="#use-with-agent">Use with your agent</a>
-        <a class="sidebar-link" href="#scope">Scope &amp; safety</a>
+        <a class="sidebar-link is-active" href="#start" aria-current="page">
+          Overview
+        </a>
+        <a class="sidebar-link" href="#quick-setup">
+          Quick setup
+        </a>
+        <a class="sidebar-link" href="#use-with-agent">
+          Use with your agent
+        </a>
+        <a class="sidebar-link" href="#scope">
+          Scope &amp; safety
+        </a>
       </nav>
       <p class="sidebar-heading sidebar-heading-spaced">SKILL INDEX</p>
       <nav class="sidebar-nav" aria-label="Skill index">
-        <a class="sidebar-link sidebar-link-public" href="#page-title">Custom Design Lab</a>
+        <a class="sidebar-link sidebar-link-public" href="#page-title">
+          Custom Design Lab
+        </a>
         <span class="sidebar-note">PUBLIC · v{publicSkill?.version}</span>
-        <a class="sidebar-link" href="#local-skills">Local skills</a>
-        {localSkills.map((skill) => <a class="sidebar-sub-link" href={`#${skill.slug}`}>{skill.name}</a>)}
+        <a class="sidebar-link" href="#local-skills">
+          Local skills
+        </a>
+        {localSkills.map((skill) => (
+          <a class="sidebar-sub-link" href={`#${skill.slug}`}>
+            {skill.name}
+          </a>
+        ))}
       </nav>
-      <div class="sidebar-footer"><span class="sidebar-status" aria-hidden="true"></span> Agent Skill format</div>
+      <div class="sidebar-footer">
+        <span class="sidebar-status" aria-hidden="true"></span> Agent Skill
+        format
+      </div>
     </aside>
 
     <main class="doc-content" id="main">
-      <div class="breadcrumb" aria-label="Breadcrumb"><a href="#start">Skills</a><span aria-hidden="true">/</span><span>Custom Design Lab</span></div>
+      <div class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#start">Skills</a>
+        <span aria-hidden="true">/</span>
+        <span>Custom Design Lab</span>
+      </div>
 
-      <section id="start" class="doc-section intro-section" aria-labelledby="page-title">
-        <div class="published-label"><span class="published-dot" aria-hidden="true"></span> PUBLIC AGENT SKILL</div>
+      <section
+        id="start"
+        class="doc-section intro-section"
+        aria-labelledby="page-title"
+      >
+        <div class="published-label">
+          <span class="published-dot" aria-hidden="true"></span> PUBLIC AGENT
+          SKILL
+        </div>
         <h1 id="page-title">Custom Design Lab</h1>
-        <p class="lede">A portable skill for designing, inspecting, evaluating, implementing, refining, and maintaining interfaces and design systems in project context.</p>
-        <div class="metadata-row" aria-label="Skill metadata"><span>v{publicSkill?.version}</span><span>{publicSkill?.license}</span><span>Agent Skills</span></div>
-        <p class="intro-note">Made by Alkiory. One focused skill, with its safety and operating rules included in the root file.</p>
+        <p class="lede">
+          A portable skill for designing, inspecting, evaluating, implementing,
+          refining, and maintaining interfaces and design systems in project
+          context.
+        </p>
+        <div class="metadata-row" aria-label="Skill metadata">
+          <span>v{publicSkill?.version}</span>
+          <span>{publicSkill?.license}</span>
+          <span>Agent Skills</span>
+        </div>
+        <p class="intro-note">
+          Made by Alkiory. One focused skill, with its safety and operating
+          rules included in the root file.
+        </p>
       </section>
 
-      <section id="quick-setup" class="doc-section" aria-labelledby="setup-title">
-        <div class="section-overline"><span>01</span> GET IT INTO YOUR PROJECT</div>
+      <section
+        id="quick-setup"
+        class="doc-section"
+        aria-labelledby="setup-title"
+      >
+        <div class="section-overline">
+          <span>01</span> GET IT INTO YOUR PROJECT
+        </div>
         <h2 id="setup-title">Quick setup</h2>
-        <p>Install the public repository with the Skills CLI. The skill follows the portable Agent Skills format; the repository does not require an agent-specific runtime or a <code>skills.sh.json</code> manifest.</p>
+        <p>
+          Install the public repository with the Skills CLI. The skill follows
+          the portable Agent Skills format; the repository does not require an
+          agent-specific runtime or a <code>skills.sh.json</code> manifest.
+        </p>
         <div class="code-block">
-          <div class="code-header"><span>TERMINAL</span><span>shell</span></div>
+          <div class="code-header">
+            <span>TERMINAL</span>
+            <span>shell</span>
+          </div>
           <pre><code>{publicSkill?.installCommand}</code></pre>
         </div>
         <div class="steps-list" aria-label="Setup steps">
-          <div class="setup-step"><span class="step-number">1</span><p><strong>Run the command</strong><br />Add the skill from the public GitHub repository.</p></div>
-          <div class="setup-step"><span class="step-number">2</span><p><strong>Open your project</strong><br />Ask your coding agent for interface or design-system work.</p></div>
-          <div class="setup-step"><span class="step-number">3</span><p><strong>State the scope</strong><br />Tell the agent whether to inspect, propose, or make a specific change.</p></div>
+          <div class="setup-step">
+            <span class="step-number">1</span>
+            <p>
+              <strong>Run the command</strong>
+              <br />
+              Add the skill from the public GitHub repository.
+            </p>
+          </div>
+          <div class="setup-step">
+            <span class="step-number">2</span>
+            <p>
+              <strong>Open your project</strong>
+              <br />
+              Ask your coding agent for interface or design-system work.
+            </p>
+          </div>
+          <div class="setup-step">
+            <span class="step-number">3</span>
+            <p>
+              <strong>State the scope</strong>
+              <br />
+              Tell the agent whether to inspect, propose, or make a specific
+              change.
+            </p>
+          </div>
         </div>
       </section>
 
-      <section id="use-with-agent" class="doc-section" aria-labelledby="agent-title">
-        <div class="section-overline"><span>02</span> WORK WITH YOUR AGENT</div>
-        <h2 id="agent-title">Start with a clear request.</h2>
-        <p>These are real examples from the skill README. Be explicit about the target and whether the agent may edit.</p>
-        <div class="prompt-list">
-          {usageExamples.map((example, index) => <article class="prompt-example"><div class="prompt-heading"><span>{example.label}</span><span>0{index + 1}</span></div><pre><code>{example.prompt}</code></pre></article>)}
+      <section
+        id="use-with-agent"
+        class="doc-section"
+        aria-labelledby="agent-title"
+      >
+        <div class="section-overline">
+          <span>02</span> WORK WITH YOUR AGENT
         </div>
-        <p class="source-note">Examples are from the <a href="https://github.com/alkiory/custom-design-lab/blob/main/README.md" target="_blank" rel="noreferrer">Custom Design Lab README <span aria-hidden="true">↗</span></a>.</p>
+        <h2 id="agent-title">Start with a clear request.</h2>
+        <p>
+          These are real examples from the skill README. Be explicit about the
+          target and whether the agent may edit.
+        </p>
+        <div class="prompt-list">
+          {usageExamples.map((example, index) => (
+            <article class="prompt-example">
+              <div class="prompt-heading">
+                <span>{example.label}</span>
+                <span>0{index + 1}</span>
+              </div>
+              <pre><code>{example.prompt}</code></pre>
+            </article>
+          ))}
+        </div>
+        <p class="source-note">
+          Examples are from the{" "}
+          <a
+            href="https://github.com/alkiory/custom-design-lab/blob/main/README.md"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Custom Design Lab README <span aria-hidden="true">↗</span>
+          </a>
+          .
+        </p>
       </section>
 
       <section id="skill-file" class="doc-section" aria-labelledby="file-title">
-        <div class="section-overline"><span>03</span> WHAT THE AGENT LOADS</div>
+        <div class="section-overline">
+          <span>03</span> WHAT THE AGENT LOADS
+        </div>
         <h2 id="file-title">A portable skill file.</h2>
-        <p>The root <code>SKILL.md</code> declares when the skill applies. Focused reference files add detail only when the task needs it.</p>
+        <p>
+          The root <code>SKILL.md</code> declares when the skill applies.
+          Focused reference files add detail only when the task needs it.
+        </p>
         <div class="code-block code-block-file">
-          <div class="code-header"><span>SKILL.MD · FRONTMATTER</span><span>yaml</span></div>
+          <div class="code-header">
+            <span>SKILL.MD · FRONTMATTER</span>
+            <span>yaml</span>
+          </div>
           <pre><code>name: custom-design-lab<br />description: "Trigger: UI design, critique, audit, design systems, components, responsive, accessibility, or visual feedback. Inspect and improve interfaces in context."<br />license: MIT<br />metadata:<br />  author: alkiory<br />  version: "0.2.0"</code></pre>
         </div>
       </section>
 
       <section id="scope" class="doc-section" aria-labelledby="scope-title">
-        <div class="section-overline"><span>04</span> KEEP THE WORK IN SCOPE</div>
+        <div class="section-overline">
+          <span>04</span> KEEP THE WORK IN SCOPE
+        </div>
         <h2 id="scope-title">Inspection is not authorization.</h2>
-        <div class="boundary-note"><span class="boundary-mark" aria-hidden="true">!</span><p>Reviews and proposals are read-only. The skill changes project files only after an explicit user request or approval, and only within that scope.</p></div>
-        <p>It also asks agents to report the capabilities and validation they actually used, rather than assuming a tool or claiming a check they could not run.</p>
-        <a class="text-link" href="https://github.com/alkiory/custom-design-lab/blob/main/SKILL.md" target="_blank" rel="noreferrer">Read the full skill source <span aria-hidden="true">↗</span></a>
+        <div class="boundary-note">
+          <span class="boundary-mark" aria-hidden="true">
+            !
+          </span>
+          <p>
+            Reviews and proposals are read-only. The skill changes project files
+            only after an explicit user request or approval, and only within
+            that scope.
+          </p>
+        </div>
+        <p>
+          It also asks agents to report the capabilities and validation they
+          actually used, rather than assuming a tool or claiming a check they
+          could not run.
+        </p>
+        <a
+          class="text-link"
+          href="https://github.com/alkiory/custom-design-lab/blob/main/SKILL.md"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Read the full skill source <span aria-hidden="true">↗</span>
+        </a>
       </section>
 
-      <section id="local-skills" class="doc-section local-section" aria-labelledby="local-title">
-        <div class="section-overline"><span>05</span> MORE AUTHOR NOTES</div>
+      <section
+        id="local-skills"
+        class="doc-section local-section"
+        aria-labelledby="local-title"
+      >
+        <div class="section-overline">
+          <span>05</span> MORE AUTHOR NOTES
+        </div>
         <h2 id="local-title">Other skills in this workspace.</h2>
-        <p>These authored workflows are registered locally. They are listed for discovery, but are not published or installable from the Custom Design Lab repository.</p>
+        <p>
+          These authored workflows are registered locally. They are listed for
+          discovery, but are not published or installable from the Custom Design
+          Lab repository.
+        </p>
         <div class="local-search-wrap">
           <label for="local-skill-search">Find a local skill</label>
-          <input id="local-skill-search" type="search" placeholder="Search by name, category, or use case" disabled aria-controls="local-skill-list" />
-          <p id="local-skill-status" class="local-search-status" aria-live="polite">All {localSkills.length} local skills are listed.</p>
+          <input
+            id="local-skill-search"
+            type="search"
+            placeholder="Search by name, category, or use case"
+            disabled
+            aria-controls="local-skill-list"
+          />
+          <p
+            id="local-skill-status"
+            class="local-search-status"
+            aria-live="polite"
+          >
+            All {localSkills.length} local skills are listed.
+          </p>
         </div>
         <ul class="local-skill-list" id="local-skill-list">
-          {localSkills.map((skill) => <li class="local-skill" id={skill.slug} data-search={`${skill.name} ${skill.category} ${skill.focus} ${skill.description} ${skill.trigger}`}><article><div class="local-skill-heading"><h3>{skill.name}</h3><span>LOCAL ONLY</span></div><p class="local-focus">{skill.focus}</p><p>{skill.description}</p><p class="local-trigger"><strong>Use when:</strong> {skill.trigger}</p></article></li>)}
+          {localSkills.map((skill) => (
+            <li
+              class="local-skill"
+              id={skill.slug}
+              data-search={`${skill.name} ${skill.category} ${skill.focus} ${skill.description} ${skill.trigger}`}
+            >
+              <article>
+                <div class="local-skill-heading">
+                  <h3>{skill.name}</h3>
+                  <span>LOCAL ONLY</span>
+                </div>
+                <p class="local-focus">{skill.focus}</p>
+                <p>{skill.description}</p>
+                <p class="local-trigger">
+                  <strong>Use when:</strong> {skill.trigger}
+                </p>
+              </article>
+            </li>
+          ))}
         </ul>
-        <p id="local-empty" class="local-empty" hidden>No matching local skills. Try a broader search.</p>
+        <p id="local-empty" class="local-empty" hidden>
+          No matching local skills. Try a broader search.
+        </p>
       </section>
     </main>
 
@@ -133,8 +323,20 @@ const description = "Set up Alkiory's public Custom Design Lab Agent Skill, see 
   </div>
 
   <footer class="site-footer">
-    <div><a class="footer-brand" href="#start">Alkiory</a><span>Skills for practical engineering work.</span></div>
-    <a class="personal-site" href="https://alkiory.com">alkiory.com <span aria-hidden="true">↗</span></a>
+    <div>
+      <a class="footer-brand" href="#start">
+        Alkiory
+      </a>
+      <span>Skills for practical engineering work.</span>
+    </div>
+    <a
+      class="personal-site"
+      href="https://alkiory.com"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      alkiory.com <span aria-hidden="true">↗</span>
+    </a>
   </footer>
 
   <script>
@@ -143,13 +345,18 @@ const description = "Set up Alkiory's public Custom Design Lab Agent Skill, see 
     const emptyState = document.querySelector("#local-empty");
     const skillsList = [...document.querySelectorAll(".local-skill")];
 
-    if (search instanceof HTMLInputElement && status && emptyState instanceof HTMLElement) {
+    if (
+      search instanceof HTMLInputElement &&
+      status &&
+      emptyState instanceof HTMLElement
+    ) {
       search.disabled = false;
       search.addEventListener("input", () => {
         const query = search.value.trim().toLocaleLowerCase();
         let visibleCount = 0;
         for (const skill of skillsList) {
-          const matches = skill.textContent?.toLocaleLowerCase().includes(query) ?? false;
+          const matches =
+            skill.textContent?.toLocaleLowerCase().includes(query) ?? false;
           skill.hidden = !matches;
           visibleCount += Number(matches);
         }
