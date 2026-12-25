@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T15:52:00Z",
+  "title": "Design System: Alkiory Skills",
+  "extensions": {
+    "colorMeta": {
+      "page": {
+        "role": "neutral",
+        "displayName": "Midnight Canvas",
+        "canonical": "oklch(0.17 0.02 255)"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Slate Surface",
+        "canonical": "oklch(0.205 0.022 255)"
+      },
+      "sidebar": {
+        "role": "neutral",
+        "displayName": "Deep Rail",
+        "canonical": "oklch(0.145 0.02 255)"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Frosted Ink",
+        "canonical": "oklch(0.94 0.01 250)"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Readable Slate",
+        "canonical": "oklch(0.78 0.018 250)"
+      },
+      "quiet": {
+        "role": "neutral",
+        "displayName": "Soft Slate",
+        "canonical": "oklch(0.68 0.015 250)"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Steel Divider",
+        "canonical": "oklch(0.34 0.02 255)"
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Shadow Divider",
+        "canonical": "oklch(0.27 0.018 255)"
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Electric Violet",
+        "canonical": "oklch(0.79 0.16 295)"
+      },
+      "accent-strong": {
+        "role": "primary",
+        "displayName": "Lavender Signal",
+        "canonical": "oklch(0.85 0.13 295)"
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Violet Tint",
+        "canonical": "oklch(0.28 0.055 295)"
+      },
+      "code": {
+        "role": "neutral",
+        "displayName": "Terminal Well",
+        "canonical": "oklch(0.115 0.015 255)"
+      },
+      "code-ink": {
+        "role": "neutral",
+        "displayName": "Code Mist",
+        "canonical": "oklch(0.91 0.012 250)"
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-navigation",
+        "value": "0 12px 28px oklch(0.04 0.012 255 / 55%)",
+        "purpose": "Lift the floating mobile navigation above the dark reading surface."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-shell",
+        "value": "76rem"
+      },
+      {
+        "name": "mobile-navigation",
+        "value": "54rem"
+      },
+      {
+        "name": "small-screen",
+        "value": "38rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Repository Link",
+      "kind": "button",
+      "description": "Compact outlined action in the sticky masthead.",
+      "html": "<a class=\"ds-repository-link\" href=\"#\">GitHub <span aria-hidden=\"true\">\u2197</span></a>",
+      "css": ".ds-repository-link { display: inline-flex; min-height: 2.35rem; align-items: center; gap: .4rem; padding: .4rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .45rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: 600 .77rem ui-sans-serif, system-ui, sans-serif; text-decoration: none; } .ds-repository-link:hover { color: oklch(0.85 0.13 295); } .ds-repository-link:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; }"
+    },
+    {
+      "name": "Code Panel",
+      "kind": "custom",
+      "description": "Selectable command or code with a compact language label.",
+      "html": "<div class=\"ds-code-panel\"><span class=\"ds-code-label\">SHELL</span><code>npx skills add alkiory/custom-design-lab</code></div>",
+      "css": ".ds-code-panel { padding: 1rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .5rem; color: oklch(0.91 0.012 250); background: oklch(0.115 0.015 255); font: .82rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; } .ds-code-label { display: block; margin-bottom: .65rem; color: oklch(0.68 0.015 250); font: 720 .64rem/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .09em; }"
+    },
+    {
+      "name": "Local Skill Search",
+      "kind": "input",
+      "description": "Native search input with visible label and focus ring.",
+      "html": "<label class=\"ds-search-label\" for=\"skill-search\">Find a local skill</label><input class=\"ds-search-input\" id=\"skill-search\" type=\"search\" placeholder=\"Search by name or use case\" />",
+      "css": ".ds-search-label { display: block; margin-bottom: .4rem; color: oklch(0.78 0.018 250); font: 600 .77rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input { width: 100%; min-height: 2.65rem; padding: .6rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .42rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: .8rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; border-color: oklch(0.79 0.16 295); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Working Reference",
+    "overview": "Layered blue-charcoal surfaces reduce glare and create a calm workbench for setup commands, real prompts, and boundaries. A crisp violet accent marks actions and orientation; restrained serif headlines bring editorial character without undermining the developer-focused interface. The system favors stable, visible content over app-like chrome: navigation is explicit, code is readable, and the catalog remains present when JavaScript is unavailable.",
+    "keyCharacteristics": [
+      "Documentation-first hierarchy with practical examples near the top.",
+      "Deep blue-charcoal surfaces and a restrained violet accent.",
+      "Flat dividers and tonal surfaces; elevation is reserved for floating search results."
+    ],
+    "dos": [
+      "Do keep skill setup, genuine usage examples, and scope boundaries easy to find.",
+      "Do keep all catalog content available without JavaScript; treat search as progressive enhancement.",
+      "Do preserve visible keyboard focus and reduced-motion behavior.",
+      "Do use the violet accent sparingly for navigation, links, and status."
+    ],
+    "donts": [
+      "Don't imply local-only skills are published or installable.",
+      "Don't replace the documentation flow with decorative cards or dashboard chrome.",
+      "Don't add external assets or blocking dependencies for basic reading.",
+      "Don't rely on color alone to distinguish publication status."
+    ]
+  }
+}

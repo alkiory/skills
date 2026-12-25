@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/seeds/
+.impeccable/questions/*.json
+.impeccable/questions/*.log
+.freebuff/
