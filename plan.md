@@ -87,3 +87,9 @@ Replaced the geometric favicon mark with the navbar's violet rounded-square `A.`
 > bro, I mean to change the "A" for the image I attached
 
 Reused `/favicon.svg` for the navbar brand image so the supplied geometric mark replaces the text `A.` and stays consistent with the browser icon.
+
+### L7 — Add project README
+
+> bro, add the README.md we miss that important file
+
+Added project setup, catalog semantics, future-skill contribution steps, project structure, testing/build, and static deployment notes. Verified each command against `package.json` and ran tests/build successfully.
