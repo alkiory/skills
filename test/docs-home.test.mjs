@@ -40,3 +40,9 @@ test("purple accents match the favicon and catalog supports future entries", () 
   assert.match(page, /<img[^>]+src="\/favicon\.svg"[^>]+alt=""/);
   assert.match(page, /localSkills\.map/);
 });
+
+test("the docs typography stays readable at small sizes", () => {
+  const remSizes = [...styles.matchAll(/font-size:\s*([0-9.]+)rem/g)].map(([, size]) => Number(size));
+  assert.ok(remSizes.every((size) => size >= 0.8125), `font size below 13px found: ${remSizes.filter((size) => size < 0.8125).join(", ")}rem`);
+  assert.match(styles, /body\s*\{[^}]*font-size:\s*1rem/s);
+});

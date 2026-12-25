@@ -23,15 +23,30 @@ typography:
     lineHeight: 1.08
   body:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    fontSize: "0.94rem"
+    fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.65
+  supporting:
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.55
+  compact:
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    fontSize: "0.8125rem"
+    fontWeight: 400
+    lineHeight: 1.5
   label:
     fontFamily: "ui-sans-serif, system-ui, sans-serif"
-    fontSize: "0.64rem"
+    fontSize: "0.8125rem"
     fontWeight: 720
     lineHeight: 1.4
     letterSpacing: "0.09em"
+  mono:
+    fontFamily: "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.6
 rounded:
   xs: "0.25rem"
   sm: "0.42rem"
@@ -85,13 +100,16 @@ Blue-charcoal neutrals establish a low-glare canvas; the violet accent is reserv
 **Body Font:** System sans (`ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`)
 **Label/Mono Font:** System sans for labels; system monospace for commands and code.
 
-**Character:** Serif headlines create a measured editorial note, while sans-serif body copy stays familiar and efficient for developer documentation. Monospace is reserved for actual technical material and terminal details.
+**Character:** Serif headlines create a measured editorial note, while sans-serif body copy stays familiar and efficient for developer documentation. Body copy is 16px; supporting text is 14px; secondary metadata stays at least 13px. Monospace is reserved for actual technical material and terminal details.
 
 ### Hierarchy
 - **Display** (600, `clamp(2.5rem, 4vw, 3.4rem)`, 1.08): Page title and the lead statement.
 - **Headline** (600, `clamp(1.7rem, 3vw, 2.15rem)`): Major documentation sections.
-- **Body** (400, `0.94rem`, 1.65): Explanations, instructions, and skill descriptions.
-- **Label** (720, `0.64rem`, 1.4, `0.09em` tracking): Section overlines and compact metadata.
+- **Body** (400, `1rem` / 16px, 1.65): Explanations, instructions, and skill descriptions.
+- **Supporting** (400, `0.875rem` / 14px, 1.55): Setup steps and secondary skill descriptions.
+- **Compact** (400, `0.8125rem` / 13px, 1.5): Breadcrumbs, source notes, and supporting metadata.
+- **Label** (720, `0.8125rem` / 13px minimum, 1.4, `0.09em` tracking): Section overlines and compact metadata.
+- **Code** (400, `0.875rem` / 14px, 1.6): Commands and prompts.
 
 ## Layout
 

@@ -93,3 +93,9 @@ Reused `/favicon.svg` for the navbar brand image so the supplied geometric mark 
 > bro, add the README.md we miss that important file
 
 Added project setup, catalog semantics, future-skill contribution steps, project structure, testing/build, and static deployment notes. Verified each command against `package.json` and ran tests/build successfully.
+
+### L8 — Increase small text sizes
+
+> found a problem, the font size is bery small like xs make it dificult to read. I see you used 11px and 12.48px that is very small
+
+Verified the stylesheet had 0.7rem (11.2px), 0.78rem (12.48px), and several smaller labels. Raised body copy to 16px, supporting copy to at least 14px, secondary text to at least 13px, and added a regression check for the minimum.

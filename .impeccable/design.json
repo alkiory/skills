@@ -90,7 +90,29 @@
         "name": "small-screen",
         "value": "38rem"
       }
-    ]
+    ],
+    "typographyMeta": {
+      "body": {
+        "displayName": "Body",
+        "purpose": "Main readable copy at 16px."
+      },
+      "supporting": {
+        "displayName": "Supporting",
+        "purpose": "Secondary explanations at 14px."
+      },
+      "compact": {
+        "displayName": "Compact",
+        "purpose": "Metadata and source notes at 13px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Short uppercase labels at 13px minimum."
+      },
+      "mono": {
+        "displayName": "Code",
+        "purpose": "Commands and agent prompts at 14px."
+      }
+    }
   },
   "components": [
     {
@@ -98,21 +120,21 @@
       "kind": "button",
       "description": "Compact outlined action in the sticky masthead.",
       "html": "<a class=\"ds-repository-link\" href=\"#\">GitHub <span aria-hidden=\"true\">\u2197</span></a>",
-      "css": ".ds-repository-link { display: inline-flex; min-height: 2.35rem; align-items: center; gap: .4rem; padding: .4rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .45rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: 600 .77rem ui-sans-serif, system-ui, sans-serif; text-decoration: none; } .ds-repository-link:hover { color: oklch(0.85 0.13 295); } .ds-repository-link:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; }"
+      "css": ".ds-repository-link { display: inline-flex; min-height: 2.35rem; align-items: center; gap: .4rem; padding: .4rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .45rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: 600 .875rem ui-sans-serif, system-ui, sans-serif; text-decoration: none; } .ds-repository-link:hover { color: oklch(0.85 0.13 295); } .ds-repository-link:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; }"
     },
     {
       "name": "Code Panel",
       "kind": "custom",
       "description": "Selectable command or code with a compact language label.",
       "html": "<div class=\"ds-code-panel\"><span class=\"ds-code-label\">SHELL</span><code>npx skills add alkiory/custom-design-lab</code></div>",
-      "css": ".ds-code-panel { padding: 1rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .5rem; color: oklch(0.91 0.012 250); background: oklch(0.115 0.015 255); font: .82rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; } .ds-code-label { display: block; margin-bottom: .65rem; color: oklch(0.68 0.015 250); font: 720 .64rem/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .09em; }"
+      "css": ".ds-code-panel { padding: 1rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .5rem; color: oklch(0.91 0.012 250); background: oklch(0.115 0.015 255); font: .82rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; } .ds-code-label { display: block; margin-bottom: .65rem; color: oklch(0.68 0.015 250); font: 720 .8125rem/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .09em; }"
     },
     {
       "name": "Local Skill Search",
       "kind": "input",
       "description": "Native search input with visible label and focus ring.",
       "html": "<label class=\"ds-search-label\" for=\"skill-search\">Find a local skill</label><input class=\"ds-search-input\" id=\"skill-search\" type=\"search\" placeholder=\"Search by name or use case\" />",
-      "css": ".ds-search-label { display: block; margin-bottom: .4rem; color: oklch(0.78 0.018 250); font: 600 .77rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input { width: 100%; min-height: 2.65rem; padding: .6rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .42rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: .8rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; border-color: oklch(0.79 0.16 295); }"
+      "css": ".ds-search-label { display: block; margin-bottom: .4rem; color: oklch(0.78 0.018 250); font: 600 .875rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input { width: 100%; min-height: 2.65rem; padding: .6rem .75rem; border: 1px solid oklch(0.34 0.02 255); border-radius: .42rem; color: oklch(0.94 0.01 250); background: oklch(0.205 0.022 255); font: .875rem ui-sans-serif, system-ui, sans-serif; } .ds-search-input:focus-visible { outline: 2px solid oklch(0.82 0.18 295); outline-offset: 3px; border-color: oklch(0.79 0.16 295); }"
     }
   ],
   "narrative": {
